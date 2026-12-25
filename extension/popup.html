@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+<body class="popup">
+  <p id="empty" hidden>Откройте видео на YouTube и нажмите на значок ещё раз.</p>
+  <main id="video" hidden>
+    <img id="preview" alt="">
+    <h1 id="title"></h1>
+    <select id="quality" aria-label="Качество">
+      <option value="1080">1080p, самое чёткое</option>
+      <option value="720" selected>720p, для телефона</option>
+      <option value="480">480p, поменьше</option>
+      <option value="360">360p, самое лёгкое</option>
+      <option value="audio">Только звук (M4A)</option>
+    </select>
+    <button id="download">Скачать</button>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
